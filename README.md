@@ -1,1 +1,1 @@
-go run .cmd/cli
+go run ./cmd/cli
